@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - MiniCalendar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 60px 40px;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .section h3 {
+            color: #555;
+            font-size: 1.3em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+        }
+
+        .section p, .section li {
+            color: #666;
+            font-size: 1.05em;
+            margin-bottom: 15px;
+        }
+
+        .section ul {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        .contact-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            margin: 30px 0;
+        }
+
+        .contact-box h3 {
+            color: white;
+            margin-bottom: 15px;
+        }
+
+        .contact-box a {
+            color: white;
+            font-size: 1.3em;
+            text-decoration: none;
+            display: inline-block;
+            padding: 15px 30px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 8px;
+            margin-top: 10px;
+            transition: all 0.3s ease;
+        }
+
+        .contact-box a:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .faq-item {
+            background: #f9f9f9;
+            padding: 25px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 4px solid #667eea;
+        }
+
+        .faq-item h4 {
+            color: #667eea;
+            font-size: 1.2em;
+            margin-bottom: 10px;
+        }
+
+        .faq-item p {
+            color: #666;
+            margin-bottom: 0;
+        }
+
+        .footer {
+            background: #f5f5f5;
+            padding: 30px 40px;
+            text-align: center;
+            color: #999;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                padding: 40px 20px;
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .content {
+                padding: 40px 20px;
+            }
+
+            .section h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🗓️ MiniCalendar Support</h1>
+            <p>We're here to help you get the most out of MiniCalendar</p>
+        </div>
+
+        <div class="content">
+            <div class="contact-box">
+                <h3>Need Help?</h3>
+                <p>Get in touch with our support team</p>
+                <a href="mailto:kalavathimacdev@gmail.com">📧 kalavathimacdev@gmail.com</a>
+            </div>
+
+            <div class="section">
+                <h2>Getting Started</h2>
+                <p>MiniCalendar is designed to make your calendar accessible right from your Mac's menu bar. Here's how to get started:</p>
+
+                <h3>1. Grant Calendar Access</h3>
+                <p>When you first launch MiniCalendar, you'll be asked to grant calendar access. Click "Grant Calendar Access" to allow the app to read your events.</p>
+
+                <h3>2. Enable Calendars</h3>
+                <p>By default, all your calendars are enabled. You can customize which calendars to display by clicking the filter icon in the footer or opening Preferences.</p>
+
+                <h3>3. Navigate Your Calendar</h3>
+                <ul>
+                    <li>Click the calendar icon in your menu bar to open MiniCalendar</li>
+                    <li>Use the arrow buttons to navigate between months/weeks</li>
+                    <li>Click "Today" to jump to the current date</li>
+                    <li>Switch between Month and Week views using the toggle</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Keyboard Shortcuts</h2>
+                <p>MiniCalendar supports powerful keyboard shortcuts to boost your productivity:</p>
+                <ul>
+                    <li><strong>⌘ + ← / →</strong> - Navigate to previous/next month or week</li>
+                    <li><strong>⌘ + ↑ / ↓</strong> - Navigate to previous/next month or week</li>
+                    <li><strong>T</strong> - Jump to today</li>
+                    <li><strong>N</strong> - Create a new event</li>
+                    <li><strong>⌘ + ,</strong> - Open preferences</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Features</h2>
+
+                <h3>Meeting Links</h3>
+                <p>MiniCalendar automatically detects meeting links in your events (Zoom, Google Meet, Microsoft Teams, Webex, and more). Click the "Join" button to open the meeting directly.</p>
+
+                <h3>Menu Bar Display Modes</h3>
+                <p>Customize what shows in your menu bar:</p>
+                <ul>
+                    <li><strong>Icon Only</strong> - Just show the calendar icon</li>
+                    <li><strong>Next Event</strong> - Display your next event title</li>
+                    <li><strong>Countdown</strong> - Show time until your next event</li>
+                </ul>
+
+                <h3>Launch at Login</h3>
+                <p>Enable "Launch at login" in Preferences to have MiniCalendar start automatically when you log in to your Mac.</p>
+            </div>
+
+            <div class="section">
+                <h2>Frequently Asked Questions</h2>
+
+                <div class="faq-item">
+                    <h4>Q: MiniCalendar isn't showing my events. What should I do?</h4>
+                    <p>A: Make sure you've granted calendar access in System Settings > Privacy & Security > Calendars. Also check that your calendars are enabled in MiniCalendar's Preferences.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>Q: How do I sync my Google Calendar?</h4>
+                    <p>A: MiniCalendar uses macOS Calendar. To sync Google Calendar, add your Google account in System Settings > Internet Accounts, then enable Calendar sync.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>Q: Can I create recurring events?</h4>
+                    <p>A: Yes! When creating an event, you can set it to repeat daily, weekly, monthly, or custom intervals.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>Q: Does MiniCalendar work with Exchange/Outlook?</h4>
+                    <p>A: Yes! MiniCalendar works with any calendar that syncs with macOS Calendar, including Exchange, Office 365, and Outlook.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>Q: Is my calendar data private?</h4>
+                    <p>A: Absolutely. All your calendar data stays on your Mac. MiniCalendar doesn't send any data to external servers or collect any information.</p>
+                </div>
+
+                <div class="faq-item">
+                    <h4>Q: How do I uninstall MiniCalendar?</h4>
+                    <p>A: Simply drag MiniCalendar from your Applications folder to the Trash. All settings will be removed automatically.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Troubleshooting</h2>
+
+                <h3>Calendar Access Issues</h3>
+                <p>If MiniCalendar can't access your calendars:</p>
+                <ul>
+                    <li>Open System Settings > Privacy & Security > Calendars</li>
+                    <li>Make sure MiniCalendar is enabled</li>
+                    <li>Restart MiniCalendar</li>
+                </ul>
+
+                <h3>Events Not Updating</h3>
+                <p>If your events aren't syncing:</p>
+                <ul>
+                    <li>Click the refresh button (circular arrow icon) in MiniCalendar</li>
+                    <li>Check that your calendars are syncing in the Calendar app</li>
+                    <li>Restart MiniCalendar</li>
+                </ul>
+
+                <h3>Meeting Links Not Working</h3>
+                <p>If meeting links aren't detected:</p>
+                <ul>
+                    <li>Make sure the meeting link is in the event's notes or location field</li>
+                    <li>Supported platforms: Zoom, Google Meet, Microsoft Teams, Webex, and more</li>
+                    <li>You can also manually click on links in the event details</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>System Requirements</h2>
+                <ul>
+                    <li>macOS 13.0 (Ventura) or later</li>
+                    <li>Calendar access permission</li>
+                    <li>Internet connection for calendar syncing (if using cloud calendars)</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Contact Support</h2>
+                <p>Still need help? We're here to assist you!</p>
+                <p>Email us at: <strong>kalavathimacdev@gmail.com</strong></p>
+                <p>We typically respond within 24 hours.</p>
+                <p>When contacting support, please include:</p>
+                <ul>
+                    <li>Your macOS version</li>
+                    <li>MiniCalendar version</li>
+                    <li>A detailed description of the issue</li>
+                    <li>Screenshots if applicable</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2025 MiniCalendar. All rights reserved.</p>
+            <p>
+                <a href="index.html">Home</a> |
+                <a href="privacy.html">Privacy Policy</a> |
+                <a href="terms.html">Terms & Conditions</a> |
+                <a href="support.html">Support</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

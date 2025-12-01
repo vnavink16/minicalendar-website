@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - MiniCalendar</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+
+        .content {
+            padding: 60px 40px;
+        }
+
+        .intro {
+            background: #f9f9f9;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            border-left: 4px solid #667eea;
+        }
+
+        .intro p {
+            font-size: 1.1em;
+            color: #555;
+        }
+
+        .section {
+            margin-bottom: 40px;
+        }
+
+        .section h2 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        .section h3 {
+            color: #555;
+            font-size: 1.3em;
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        .section p, .section li {
+            color: #666;
+            font-size: 1.05em;
+            margin-bottom: 15px;
+        }
+
+        .section ul, .section ol {
+            margin-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        .highlight-box {
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .highlight-box strong {
+            color: #2e7d32;
+        }
+
+        .footer {
+            background: #f5f5f5;
+            padding: 30px 40px;
+            text-align: center;
+            color: #999;
+            border-top: 1px solid #e0e0e0;
+        }
+
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        .footer a:hover {
+            text-decoration: underline;
+        }
+
+        .last-updated {
+            font-style: italic;
+            color: #999;
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                padding: 40px 20px;
+            }
+
+            .header h1 {
+                font-size: 2em;
+            }
+
+            .content {
+                padding: 40px 20px;
+            }
+
+            .section h2 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🔒 Privacy Policy</h1>
+            <p>Your privacy is important to us</p>
+        </div>
+
+        <div class="content">
+            <p class="last-updated">Last Updated: December 2, 2025</p>
+
+            <div class="intro">
+                <p><strong>MiniCalendar is committed to protecting your privacy.</strong> This Privacy Policy explains how we handle your information when you use our macOS application. The short version: We don't collect, store, or transmit any of your personal data or calendar information.</p>
+            </div>
+
+            <div class="highlight-box">
+                <p><strong>Privacy First:</strong> MiniCalendar is designed with privacy as a core principle. All your calendar data stays on your Mac. We never send your data to our servers or any third parties.</p>
+            </div>
+
+            <section class="section">
+                <h2>Information We Don't Collect</h2>
+                <p>MiniCalendar does NOT collect, store, or transmit:</p>
+                <ul>
+                    <li>Calendar events or event details</li>
+                    <li>Personal information (name, email, etc.)</li>
+                    <li>Meeting links or URLs</li>
+                    <li>Calendar names or sources</li>
+                    <li>Usage data or analytics</li>
+                    <li>Device information</li>
+                    <li>Location data</li>
+                    <li>Any other personal information</li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2>How MiniCalendar Works</h2>
+                <p>MiniCalendar operates entirely on your local Mac:</p>
+                <ol>
+                    <li><strong>Calendar Access:</strong> With your permission, MiniCalendar accesses your calendar data through macOS Calendar (formerly iCal) using Apple's EventKit framework.</li>
+                    <li><strong>Local Processing:</strong> All calendar data is read and processed locally on your Mac. Nothing is sent to external servers.</li>
+                    <li><strong>Display Only:</strong> MiniCalendar displays your calendar information in the menu bar. Your data never leaves your device.</li>
+                    <li><strong>Settings Storage:</strong> Your preferences (like first day of week, enabled calendars, etc.) are stored locally using macOS UserDefaults.</li>
+                </ol>
+            </section>
+
+            <section class="section">
+                <h2>Permissions Required</h2>
+                <p>MiniCalendar requires the following permissions to function:</p>
+
+                <h3>Calendar Access</h3>
+                <p>MiniCalendar requests access to your calendars to display your events and allow you to create new events. This is a standard macOS permission that you grant when you first use the app.</p>
+                <p>You can revoke this permission at any time in System Settings > Privacy & Security > Calendars.</p>
+
+                <h3>No Other Permissions</h3>
+                <p>MiniCalendar does not request or require any other system permissions such as:</p>
+                <ul>
+                    <li>Network access (no internet connection needed)</li>
+                    <li>Location services</li>
+                    <li>Contacts</li>
+                    <li>Microphone or camera</li>
+                    <li>File system access beyond calendar data</li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2>Data Storage</h2>
+                <p>The only data MiniCalendar stores locally on your Mac includes:</p>
+                <ul>
+                    <li><strong>User Preferences:</strong> Settings like your preferred first day of week, which calendars to display, menu bar display mode, and launch at login preference.</li>
+                    <li><strong>No Calendar Data:</strong> We don't store copies of your calendar events. All event data is read directly from macOS Calendar when needed.</li>
+                </ul>
+                <p>This data is stored using macOS UserDefaults and remains on your Mac. It is not transmitted anywhere.</p>
+            </section>
+
+            <section class="section">
+                <h2>Third-Party Services</h2>
+                <p>MiniCalendar does not integrate with or send data to any third-party services, including:</p>
+                <ul>
+                    <li>Analytics services</li>
+                    <li>Crash reporting services</li>
+                    <li>Advertising networks</li>
+                    <li>Social media platforms</li>
+                    <li>Cloud storage services</li>
+                </ul>
+
+                <h3>Meeting Links</h3>
+                <p>When you click a meeting link (Zoom, Google Meet, Teams, etc.) detected in your events, MiniCalendar opens the link in your default web browser. This is equivalent to clicking a link yourself - we don't track or log these actions.</p>
+            </section>
+
+            <section class="section">
+                <h2>Calendar Synchronization</h2>
+                <p>If you use cloud-based calendars (iCloud, Google Calendar, Exchange, etc.), your calendar data syncs through macOS Calendar, not through MiniCalendar. Your calendar sync settings are managed in System Settings > Internet Accounts.</p>
+                <p>MiniCalendar simply reads this data locally from macOS Calendar and has no control over or access to your synchronization settings or credentials.</p>
+            </section>
+
+            <section class="section">
+                <h2>Children's Privacy</h2>
+                <p>MiniCalendar does not collect any information from anyone, including children under 13. Since we don't collect any data, there are no special considerations for children's privacy.</p>
+            </section>
+
+            <section class="section">
+                <h2>Data Security</h2>
+                <p>Since MiniCalendar doesn't collect or transmit your data, there's no data at risk of being intercepted or breached. Your calendar data security depends on:</p>
+                <ul>
+                    <li>Your Mac's security settings</li>
+                    <li>macOS Calendar's security</li>
+                    <li>Your calendar service provider's security (if using cloud calendars)</li>
+                </ul>
+                <p>We recommend keeping your Mac and macOS updated to ensure the best security practices.</p>
+            </section>
+
+            <section class="section">
+                <h2>Your Rights</h2>
+                <p>Since we don't collect any of your data, there's no data for us to:</p>
+                <ul>
+                    <li>Access or review</li>
+                    <li>Correct or update</li>
+                    <li>Delete or forget</li>
+                    <li>Export or transfer</li>
+                </ul>
+                <p>You have complete control over your calendar data through macOS Calendar and your calendar service providers.</p>
+            </section>
+
+            <section class="section">
+                <h2>Uninstalling MiniCalendar</h2>
+                <p>If you choose to uninstall MiniCalendar:</p>
+                <ol>
+                    <li>Drag MiniCalendar from your Applications folder to the Trash</li>
+                    <li>Your preferences will be automatically removed</li>
+                    <li>Your calendar data remains untouched in macOS Calendar</li>
+                    <li>You can revoke calendar access permission in System Settings > Privacy & Security > Calendars</li>
+                </ol>
+            </section>
+
+            <section class="section">
+                <h2>International Users</h2>
+                <p>MiniCalendar is a local application that works entirely on your Mac, regardless of your location. Since no data is transmitted, there are no international data transfer concerns.</p>
+            </section>
+
+            <section class="section">
+                <h2>Changes to This Privacy Policy</h2>
+                <p>We may update this Privacy Policy from time to time. If we make any changes, we will update the "Last Updated" date at the top of this policy. Continued use of MiniCalendar after any changes constitutes acceptance of the updated policy.</p>
+                <p>We will notify users of any material changes through the app or our website.</p>
+            </section>
+
+            <section class="section">
+                <h2>Contact Us</h2>
+                <p>If you have any questions about this Privacy Policy or MiniCalendar's privacy practices, please contact us:</p>
+                <p><strong>Email:</strong> <a href="mailto:kalavathimacdev@gmail.com" style="color: #667eea;">kalavathimacdev@gmail.com</a></p>
+            </section>
+
+            <div class="highlight-box">
+                <p><strong>Summary:</strong> MiniCalendar is designed to respect your privacy completely. We don't collect, store, or transmit any of your data. Everything happens locally on your Mac, and you have complete control over your information.</p>
+            </div>
+
+            <section class="section">
+                <h2>Compliance</h2>
+                <p>This privacy policy is designed to comply with:</p>
+                <ul>
+                    <li>General Data Protection Regulation (GDPR)</li>
+                    <li>California Consumer Privacy Act (CCPA)</li>
+                    <li>Apple App Store Privacy Guidelines</li>
+                    <li>Other applicable privacy regulations</li>
+                </ul>
+                <p>Since we don't collect any personal data, most regulations don't apply to MiniCalendar's operations.</p>
+            </section>
+        </div>
+
+        <div class="footer">
+            <p>&copy; 2025 MiniCalendar. All rights reserved.</p>
+            <p>
+                <a href="index.html">Home</a> |
+                <a href="privacy.html">Privacy Policy</a> |
+                <a href="terms.html">Terms & Conditions</a> |
+                <a href="support.html">Support</a>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
